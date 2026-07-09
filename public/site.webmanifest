@@ -1,0 +1,9 @@
+{
+  "name": "Carmen Fruits Ltd",
+  "short_name": "Carmen Fruits",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2E7D32",
+  "description": "Fresh Fruits Direct from Trusted Kenyan Farmers"
+}

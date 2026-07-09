@@ -1,0 +1,186 @@
+import { NavItem, Product, Service, Stat } from "@/types";
+
+export const company = {
+  name: "Carmen Fruits Ltd",
+  tagline: "Fresh Fruits Direct from Trusted Kenyan Farmers",
+  location: "Embu, Kenya",
+  whatsapp: "+254712345678",
+  email: "info@carmenfruits.co.ke",
+  phone: "+254 712 345 678",
+};
+
+export const navItems: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Products", href: "/products" },
+  { label: "Services", href: "/services" },
+  { label: "Farmers", href: "/farmers" },
+  { label: "Compost Manure", href: "/compost-manure" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/contact" },
+];
+
+export const featuredProducts: Product[] = [
+  {
+    id: "p1",
+    name: "Hass Avocados",
+    slug: "hass-avocados",
+    category: "Avocados",
+    description: "Export-grade, creamy, oil-rich avocados sourced from high-altitude farms.",
+    benefits: ["Heart-healthy fats", "Premium export quality", "Consistent sizing"],
+    availability: "All-year with peak seasons in Mar-Jun and Oct-Dec",
+    packaging: "4kg and 10kg cartons",
+    image: "/images/products/avocado.jpg",
+  },
+  {
+    id: "p2",
+    name: "Apple Mangoes",
+    slug: "apple-mangoes",
+    category: "Mangoes",
+    description: "Sweet and aromatic mangoes optimized for local retail and institutional supply.",
+    benefits: ["High vitamin C", "Naturally sweet", "Hand-selected at harvest"],
+    availability: "Seasonal: Nov-Mar",
+    packaging: "5kg and 12kg crates",
+    image: "/images/products/mango.jpg",
+  },
+  {
+    id: "p3",
+    name: "Premium Bananas",
+    slug: "premium-bananas",
+    category: "Bananas",
+    description: "Uniform sweet bananas suitable for supermarkets, schools, and hotels.",
+    benefits: ["Energy-rich", "Low waste rate", "Reliable weekly supply"],
+    availability: "All-year",
+    packaging: "Bunches and 18kg boxes",
+    image: "/images/products/banana.jpg",
+  },
+];
+
+export const productCatalog: Product[] = [
+  ...featuredProducts,
+  {
+    id: "p4",
+    name: "Plantains",
+    slug: "plantains",
+    category: "Plantains",
+    description: "Firm cooking plantains for wholesale and foodservice operations.",
+    benefits: ["Excellent cooking texture", "Long shelf life"],
+    availability: "All-year",
+    packaging: "Bulk sacks and crates",
+    image: "/images/products/plantain.jpg",
+  },
+  {
+    id: "p5",
+    name: "Sweet Bananas",
+    slug: "sweet-bananas",
+    category: "Sweet Bananas",
+    description: "Naturally sweet mini bananas loved by families and schools.",
+    benefits: ["Kid-friendly", "Nutrient-dense"],
+    availability: "All-year",
+    packaging: "Retail clusters and cartons",
+    image: "/images/products/sweet-banana.jpg",
+  },
+  {
+    id: "p6",
+    name: "Pawpaw",
+    slug: "pawpaw",
+    category: "Pawpaw",
+    description: "Fresh pawpaw for juice processors and retail markets.",
+    benefits: ["Digestive enzymes", "Bright orange flesh"],
+    availability: "Most months",
+    packaging: "6kg and 10kg crates",
+    image: "/images/products/pawpaw.jpg",
+  },
+  {
+    id: "p7",
+    name: "Lemons",
+    slug: "lemons",
+    category: "Lemons",
+    description: "Juicy citrus lemons for hotels, institutions, and fresh produce buyers.",
+    benefits: ["High juice content", "Strong aroma"],
+    availability: "All-year",
+    packaging: "5kg boxes",
+    image: "/images/products/lemons.jpg",
+  },
+  {
+    id: "p8",
+    name: "Citrus Mix",
+    slug: "citrus-mix",
+    category: "Citrus",
+    description: "Mixed citrus assortment for retailers and subscription boxes.",
+    benefits: ["Diverse flavor profile", "Vitamin-rich selection"],
+    availability: "Seasonal cycles",
+    packaging: "Mixed cartons",
+    image: "/images/products/citrus.jpg",
+  },
+  {
+    id: "p9",
+    name: "Sweet Potatoes",
+    slug: "sweet-potatoes",
+    category: "Sweet Potatoes",
+    description: "Farm-fresh sweet potatoes from certified partner farmers.",
+    benefits: ["High fiber", "Great for institutions"],
+    availability: "All-year",
+    packaging: "25kg sacks",
+    image: "/images/products/sweet-potato.jpg",
+  },
+];
+
+export const services: Service[] = [
+  {
+    id: "s1",
+    title: "Wholesale Supply",
+    description: "Volume-based fruit fulfillment for distributors and market aggregators.",
+    audience: ["Wholesalers", "Exporters", "County buyers"],
+  },
+  {
+    id: "s2",
+    title: "Retail Supply",
+    description: "Consistent quality deliveries for mini-markets and supermarkets.",
+    audience: ["Supermarkets", "Retail shops", "Online vendors"],
+  },
+  {
+    id: "s3",
+    title: "Institution Supply",
+    description: "Contract supply for schools, hospitals, hotels, NGOs, and government projects.",
+    audience: ["Schools", "Hospitals", "Hotels", "NGOs", "County governments"],
+  },
+  {
+    id: "s4",
+    title: "Farmer Consultancy",
+    description: "On-farm support for fruit quality, post-harvest handling, and market readiness.",
+    audience: ["Smallholder farmers", "Cooperatives"],
+  },
+  {
+    id: "s5",
+    title: "Fruit Sourcing",
+    description: "Multi-county sourcing network for stable demand and quality assurance.",
+    audience: ["Processors", "Bulk buyers"],
+  },
+];
+
+export const stats: Stat[] = [
+  { label: "Partner Farmers", value: 1200, suffix: "+" },
+  { label: "Counties Reached", value: 18, suffix: "+" },
+  { label: "Weekly Orders", value: 480, suffix: "+" },
+  { label: "Customer Satisfaction", value: 98, suffix: "%" },
+];
+
+export const adminNav = [
+  { label: "Dashboard", href: "/admin/dashboard" },
+  { label: "Analytics", href: "/admin/dashboard#analytics" },
+  { label: "Products", href: "/admin/products" },
+  { label: "Categories", href: "/admin/categories" },
+  { label: "Orders", href: "/admin/orders" },
+  { label: "Customers", href: "/admin/customers" },
+  { label: "Farmer Applications", href: "/admin/farmer-applications" },
+  { label: "Blog Posts", href: "/admin/blog-posts" },
+  { label: "Gallery", href: "/admin/gallery" },
+  { label: "Testimonials", href: "/admin/testimonials" },
+  { label: "Users", href: "/admin/users" },
+  { label: "Roles", href: "/admin/roles" },
+  { label: "Settings", href: "/admin/settings" },
+  { label: "Messages", href: "/admin/messages" },
+  { label: "Newsletter Subscribers", href: "/admin/newsletter-subscribers" },
+];
